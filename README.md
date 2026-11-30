@@ -1,63 +1,55 @@
-<!-- ⚡ CYBER CODER HEADER BANNER -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f1638,100:6c5ce7&height=210&section=header&text=MYSTERIOUSBOTS&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=%E2%9A%A1%20Official%20Bot%20Developer%20%E2%80%A2%20Music%20Bots%20%E2%80%A2%20Automation%20%E2%9A%A1&descAlignY=62&descSize=16" width="100%" />
-</div>
-
-<!-- ⌨️ CODER TYPING ANIMATION -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=1000&color=A29BFE&center=true&vCenter=true&width=600&lines=%3E+Welcome+to+MYSTERIOUSBOTS+Official+%F0%9F%9A%80;%3E+Building+Next-Gen+Telegram+%26+Music+Bots+%F0%9F%A4%96;%3E+Python+%E2%80%A2+Pyrogram+%E2%80%A2+Web+Dev+%E2%80%A2+APIs+%E2%9A%A1" alt="Typing SVG" />
-</div>
-
-<br/>
-
-<!-- 🔥 ALL OFFICIAL LINKS IN SLEEK CODER BUTTONS -->
+<!-- ⚡ SLEEK TERMINAL HEADER -->
 <div align="center">
   <a href="https://t.me/MYSTERIOUSXBOTS">
-    <img src="https://img.shields.io/badge/BOTS%20CHANNEL-MYSTERIOUSXBOTS-6C5CE7?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d1117" alt="MYSTERIOUSXBOTS" />
-  </a>
-  <a href="https://t.me/MusicXUpdate">
-    <img src="https://img.shields.io/badge/UPDATES-MusicXUpdate-00CEC9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d1117" alt="MusicXUpdate" />
-  </a>
-  <a href="https://t.me/ronexiq">
-    <img src="https://img.shields.io/badge/OWNER-@ronexiq-A29BFE?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d1117" alt="Owner" />
-  </a>
-  <a href="https://instagram.com/Oyeeeronak">
-    <img src="https://img.shields.io/badge/INSTAGRAM-Oyeeeronak-E1306C?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d1117" alt="Instagram" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&duration=3000&pause=1200&color=00F0FF&center=true&vCenter=true&width=700&height=70&lines=root%40MYSTERIOUSBOTS%3A~%24+init;Building+High-Speed+Telegram+Bots;Python+%E2%80%A2+Pyrogram+%E2%80%A2+Web+Dev+%E2%80%A2+APIs" alt="Terminal Header" />
   </a>
 </div>
 
-<br/>
+<p align="center">
+  <b>ᴏғғɪᴄɪᴀʟ ʙᴏᴛ ᴅᴇᴠᴇʟᴏᴘᴍᴇɴᴛ ʜᴜʙ & ᴀᴜᴛᴏᴍᴀᴛɪᴏɴ ɴᴇᴛᴡᴏʀᴋ — ʙʏ ʀᴏɴᴀᴋ (@ronexiq)</b>
+</p>
 
-<!-- 📊 LIVE PROFILE STATUS BUTTONS -->
+<!-- 🔥 ULTRA-CLEAN DARK CODER BUTTONS -->
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=MYSTERIOUSBOTS&label=PROFILE%20VIEWS&color=6c5ce7&labelColor=0d1117&style=for-the-badge" alt="Views" />
-  <img src="https://img.shields.io/github/followers/MYSTERIOUSBOTS?label=FOLLOWERS&color=00cec9&labelColor=0d1117&style=for-the-badge&logo=github" alt="Followers" />
-  <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20COLLAB-a29bfe?style=for-the-badge&labelColor=0d1117" alt="Status" />
+  <a href="https://t.me/MYSTERIOUSXBOTS">
+    <img src="https://img.shields.io/badge/BOTS%20NETWORK-MYSTERIOUSXBOTS-0d1117?style=for-the-badge&logo=telegram&logoColor=00F0FF&labelColor=161b22" alt="MYSTERIOUSXBOTS" />
+  </a>
+  <a href="https://t.me/MusicXUpdate">
+    <img src="https://img.shields.io/badge/UPDATES-MusicXUpdate-0d1117?style=for-the-badge&logo=telegram&logoColor=00F0FF&labelColor=161b22" alt="MusicXUpdate" />
+  </a>
+  <a href="https://t.me/ronexiq">
+    <img src="https://img.shields.io/badge/OWNER-@ronexiq-0d1117?style=for-the-badge&logo=telegram&logoColor=ffffff&labelColor=161b22" alt="Owner" />
+  </a>
+  <a href="https://instagram.com/Oyeeeronak">
+    <img src="https://img.shields.io/badge/INSTAGRAM-Oyeeeronak-0d1117?style=for-the-badge&logo=instagram&logoColor=FF2A54&labelColor=161b22" alt="Instagram" />
+  </a>
+</div>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=MYSTERIOUSBOTS&label=PROFILE+VIEWS&color=161b22&labelColor=0d1117&style=flat-square" alt="Views" />
+  <img src="https://img.shields.io/github/followers/MYSTERIOUSBOTS?label=FOLLOWERS&color=161b22&labelColor=0d1117&style=flat-square&logo=github&logoColor=00F0FF" alt="Followers" />
+  <img src="https://img.shields.io/badge/STATUS-AVAILABLE_FOR_COLLAB-161b22?style=flat-square&labelColor=0d1117&logo=statuspage&logoColor=00F0FF" alt="Status" />
 </div>
 
 <br/>
 
 ---
 
-### 💻 `whoami` — About Me
+### `01 // SYSTEM_INFO`
 
-<table>
-  <tr>
-    <td width="63%">
+```toml
+# neofetch --user mysteriousbots
 
-```json
-{
-  "brand": "MYSTERIOUSBOTS (Official)",
-  "owner": "Ronak (@ronexiq)",
-  "role": "Bot Developer • Web Dev • Automation",
-  "location": "India 🇮🇳",
-  "main_channel": "t.me/MYSTERIOUSXBOTS",
-  "updates": "t.me/MusicXUpdate",
-  "instagram": "@Oyeeeronak",
-  "specialty": [
-    "Telegram VC Music Bots",
-    "Automation & Utility Bots",
-    "Custom Web Apps & APIs"
-  ],
-  "motto": "Code it once, automate forever ⚡"
-}
+[identity]
+brand        = "MYSTERIOUSBOTS (Official)"
+developer    = "Ronak (@ronexiq)"
+location     = "India 🇮🇳"
+focus        = ["Telegram VC Music Bots", "Automation", "REST APIs", "Web UI"]
+
+[channels]
+bots_hub     = "[https://t.me/MYSTERIOUSXBOTS](https://t.me/MYSTERIOUSXBOTS)"
+updates      = "[https://t.me/MusicXUpdate](https://t.me/MusicXUpdate)"
+instagram    = "[https://instagram.com/Oyeeeronak](https://instagram.com/Oyeeeronak)"
+
+[philosophy]
+motto        = "Clean architecture, zero bloat, 24/7 uptime."
